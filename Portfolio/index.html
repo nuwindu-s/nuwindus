@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuwindu Satyana | Frontend Engineer</title>
+    <!-- Fonts: 'Space Grotesk' for futuristic headings, 'Inter' for clean body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Gradient/Glow Effects -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-text">NS</span>
+        </a>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li> <!-- Renamed strictly for modern feel -->
+                <li><a href="extra.html">About</a></li>
+                <li><a href="referees.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+
+            <!-- Left Column: Text Content -->
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="wave">👋</span> Hi there!
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="text-gradient">NUWINDU SATYANA</SAmp>
+                </h1>
+
+                <p class="hero-description">
+                    Motivated undergraduate pursuing a BSc (Hons) in Information Technology with strong
+                    interest in software engineering and full-stack development.
+                </p>
+
+                <div class="cta-group">
+                    <a href="projects.html" class="btn btn-primary">View My Work</a>
+                    <a href="referees.html" class="btn btn-secondary">Contact Me</a>
+                </div>
+
+                <div class="tech-stack-mini">
+                    <span>Tech Stack:</span>
+                    <i class="fab fa-react" title="React"></i>
+                    <i class="fab fa-js" title="JavaScript"></i>
+                    <i class="fab fa-node" title="Node.js"></i>
+                    <i class="fas fa-database" title="MongoDB"></i>
+                </div>
+            </div>
+
+            <!-- Right Column: Illustration -->
+            <div class="hero-image-wrapper">
+                <div class="image-bg-effect"></div>
+                <!-- Using the generated image -->
+                <img src="hero.png" alt="Frontend Developer Illustration" class="hero-img">
+
+                <!-- Floating Icons (Using FontAwesome for crispness) -->
+                <div class="floating-icon icon-1"><i class="fab fa-react"></i></div>
+                <div class="floating-icon icon-2"><i class="fab fa-css3-alt"></i></div>
+                <div class="floating-icon icon-3"><i class="fas fa-code"></i></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Javascript for Mobile Menu -->
+    <script src="script.js"></script>
+</body>
+
+</html>

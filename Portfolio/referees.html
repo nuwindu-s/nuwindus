@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Nuwindu Satyana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-text">NS</span>
+        </a>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="extra.html">About</a></li>
+                <li><a href="referees.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        
+        <div class="container contact-container">
+            <!-- Left Side: Contact Information -->
+            <div class="contact-info-side">
+                <h1>Contact Us</h1>
+                <p class="contact-intro">Let's build something amazing together. Reach out for collaborations, project
+                    inquiries, or just to say hello.</p>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Address</h4>
+                        <p>Colombo, Sri Lanka</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Phone</h4>
+                        <a href="tel:+94703382510">+94 70 338 2510</a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h4>Email</h4>
+                        <a href="mailto:nuwindusatyana1@gmail.com">nuwindusatyana1@gmail.com</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links-row">
+                    <a href="https://www.linkedin.com/in/nuwindus" target="_blank" class="social-btn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nuwindu-s" target="_blank" class="social-btn"><i
+                            class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Side: Contact Form Card -->
+            <div class="contact-form-card">
+                <h2>Send Message</h2>
+                <form action="https://formsubmit.co/nuwindusatyana1@gmail.com" method="POST">
+                    <!-- Hidden inputs for FormSubmit configuration -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="example@email.com"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="Write your message..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-teal">Send</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Nuwindu Satyana.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
